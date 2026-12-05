@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+nltk
+Sastrawi
+gensim
+scikit-learn
+sentence-transformers
+bertopic==0.17.4
+umap-learn
+hdbscan
+notebook
