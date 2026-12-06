@@ -8,6 +8,7 @@ Tugas mata kuliah Text Analytics.
 | Berkas | Keterangan |
 |---|---|
 | `25917045_Muhammad_Daffa_Raihan_TopicModeling.ipynb` | Notebook utama dengan output tersimpan |
+| `Laporan_TopicModeling.pdf` | Laporan pendamping: seluruh kode dengan penjelasan, output, dan rujukan |
 | `data/reviews.csv` | Dataset |
 | `requirements.txt` | Pustaka Python |
 
